@@ -1,0 +1,161 @@
+.heder{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    
+
+}
+
+.logo{
+position: relative;
+width: 409px;
+}
+.sircle{
+    width: 5px;
+    height: 5px;
+    background-color: #FDA300;
+    border-radius: 100%;
+    position: absolute;
+    right: 359px;
+    top: 17px;
+}
+.ul{
+    list-style: none;
+    display: flex;
+    
+}
+.ul li{
+    margin: 10px;
+
+
+}
+.bg_grey{
+    background-color: #F1F1F1;
+    min-height: 500px;
+}
+.text{
+    margin-left: 50px;
+    height: 300px;
+    
+}
+.hero{
+    width: 346px;
+    height: 420px;
+    background-repeat: no-repeat;
+   
+}
+
+.pikme{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding-right: 100px;
+    padding-top: 10px;
+    align-items: center;
+    
+}
+
+.btn{
+    display: none;
+    position: relative;
+}
+
+
+.menu_2{
+    background-color: #ffffff;
+    width: 100%;
+    height: 250px;
+}
+@media (max-width:531px){
+    .menu{
+        display: block;
+        background-color: #bbb1b1;
+        position: absolute;
+        width: 100%;
+        height: 40vh;
+        z-index: 1;
+        left: -100%;
+        top: 38px;
+        transition: 0.3s;
+
+    }
+    .heder{
+        padding: 10px;
+    }
+    .btn{
+        display: block;
+        width: 25px;
+        height: 17px;
+        
+        position: relative;
+    }
+    .ul{
+        display: block;
+        color: #3b3939;
+        z-index: 2;
+        padding: 10px;
+        
+    }
+
+    .openMenu{
+        left: 0;
+    }
+
+    .btn::before{
+        content: '';
+        width: 100%;
+        height: 19%;
+        background-color: black;
+        position: absolute;
+        left: 0;
+        top: 0;
+        transition: 0.3s;
+    }
+
+      .btn::after{
+        content: '';
+        width: 100%;
+        height: 15%;
+        background-color: black;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        transition: 0.3s;
+
+    }
+
+    .btn span{
+
+         width: 100%;
+        height: 16%;
+        background-color: black;
+        position: absolute;
+        left: 0;
+        bottom:7px;
+
+    }
+    .open::before{
+    transform: rotate(45deg);
+    top: 7px;
+
+}
+.open::after{
+    transform: rotate(-45deg);
+    bottom: 7px;
+}
+
+
+.open span{
+    transform: scale(0);
+}
+
+.ul li{
+    font-size: 25px;
+}
+
+
+}
+.scroll{
+    overflow: hidden;
+}
